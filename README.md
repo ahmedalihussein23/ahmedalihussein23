@@ -40,7 +40,17 @@ The current Skills CLI documents repository installation as `npx skills add <own
 | TokenBrain | `npx skills add ahmedalihussein23/token-brain-skill` |
 | CodeIntelligence | `npx skills add ahmedalihussein23/code-intelligence-skill` |
 
-The command format follows the [Skills CLI documentation](https://www.skills.sh/docs/faq). Public URL installation and in-platform runtime behavior still need independent verification. The currently verified public demo is [DesignRescue](https://ahmedalihussein23.github.io/design-rescue-skill/).
+The command format follows the [Skills CLI documentation](https://www.skills.sh/docs/faq). Public GitHub URL installation completed successfully with Skills CLI for all ten repositories into Codex scope; this verifies installation/copying, not execution inside each live agent runtime. Skills.sh indexing is confirmed for DesignRescue only; the other listings were not found during the latest check.
+
+## Live demos
+
+- [DesignRescue](https://ahmedalihussein23.github.io/design-rescue-skill/)
+- [CinematicWeb](https://ahmedalihussein23.github.io/cinematic-web-skill/)
+- [MotionDNA](https://ahmedalihussein23.github.io/motion-dna-skill/)
+- [DesignIntelligence](https://ahmedalihussein23.github.io/design-intelligence-skill/)
+- [ProductVerse](https://ahmedalihussein23.github.io/productverse-skill/)
+- [LaunchMotion](https://ahmedalihussein23.github.io/launch-motion-skill/)
+- [FrontendDoctor](https://ahmedalihussein23.github.io/frontend-doctor-skill/)
 
 
 ## Tools and topics
