@@ -23,6 +23,26 @@ These are student-led learning and development projects. Each repository documen
 - [TokenBrain](https://github.com/ahmedalihussein23/token-brain-skill) — bounded repository file selection for task-focused context gathering.
 - [CodeIntelligence](https://github.com/ahmedalihussein23/code-intelligence-skill) — read-only Python AST checks for selected correctness and security patterns.
 
+## Install the skills
+
+The current Skills CLI documents repository installation as `npx skills add <owner>/<skill-name>`. Run the command for the project you want:
+
+| Skill | Install |
+|---|---|
+| DesignRescue | `npx skills add ahmedalihussein23/design-rescue-skill` |
+| CinematicWeb | `npx skills add ahmedalihussein23/cinematic-web-skill` |
+| MotionDNA | `npx skills add ahmedalihussein23/motion-dna-skill` |
+| DesignIntelligence | `npx skills add ahmedalihussein23/design-intelligence-skill` |
+| FrontendDoctor | `npx skills add ahmedalihussein23/frontend-doctor-skill` |
+| ProductVerse | `npx skills add ahmedalihussein23/productverse-skill` |
+| LaunchMotion | `npx skills add ahmedalihussein23/launch-motion-skill` |
+| AgentFlow | `npx skills add ahmedalihussein23/agentflow-skill` |
+| TokenBrain | `npx skills add ahmedalihussein23/token-brain-skill` |
+| CodeIntelligence | `npx skills add ahmedalihussein23/code-intelligence-skill` |
+
+The command format follows the [Skills CLI documentation](https://www.skills.sh/docs/faq). Public URL installation and in-platform runtime behavior still need independent verification. The currently verified public demo is [DesignRescue](https://ahmedalihussein23.github.io/design-rescue-skill/).
+
+
 ## Tools and topics
 
 Python · MATLAB · Arduino · Git · GitHub · Software Engineering · Computer Engineering · AI Agents · Machine Learning · Scientific Computing · Frontend Accessibility
